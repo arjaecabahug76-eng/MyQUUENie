@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday My Love❤️ </title>
+  <style>
+    body {
+      margin: 0; font-family: Arial, sans-serif; text-align: center;
+      background: linear-gradient(135deg, #e48daa, #b5fffc);
+      overflow: hidden;
+    }
+    h1 { margin-top: 20vh; font-size: 3rem; color: #d63384; }
+    button {
+      margin-top: 40px; padding: 15px 30px; font-size: 1.2rem;
+      background: #d63384; color: white; border: none;
+      border-radius: 30px; cursor: pointer;
+    }
+    button:hover { background: #ff4081; }
+    .heart {
+      position: fixed; bottom: -10px; font-size: 24px;
+      animation: floatUp 8s linear infinite;
+      color: #ff4d6d; opacity: 0.7;
+    }
+    @keyframes floatUp {
+      from { transform: translateY(0); }
+      to { transform: translateY(-110vh); }
+    }
+  </style>
+</head>
+<body>
+  <h1>Happy Birthday My Love💌 </h1>
+
+  <audio id="bgMusic" autoplay loop>
+    <source src="Tothapi.mp3" type="audio/mp3">
+  </audio>
+  <br>
+  <button onclick="toggleMusic()">🎵 Play/Pause Music</button>
+  <br>
+  <button onclick="location.href='photos.html'">📸 Click for more</button>
+
+  <script>
+    function toggleMusic() {
+      const music = document.getElementById("bgMusic");
+      if (music.paused) music.play();
+      else music.pause();
+    }
+    // floating hearts
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerHTML = "❤";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (4 + Math.random() * 6) + "s";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 8000);
+    }
+    setInterval(createHeart, 1000);
+  </script>
+</body>
+</html>

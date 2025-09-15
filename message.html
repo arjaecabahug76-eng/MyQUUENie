@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Message 💌</title>
+  <style>
+    body {
+      margin: 0; font-family: Arial, sans-serif; text-align: center;
+      background: linear-gradient(135deg, #ffe4f1, #f6e6ff);
+    }
+    h1 { padding: 20px; color: #d63384; }
+    .message {
+      max-width: 700px; margin: 40px auto; padding: 20px;
+      background: white; border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      font-size: 1.2rem;
+    }
+    button {
+      margin: 20px; padding: 12px 25px; font-size: 1rem;
+      background: #d63384; color: white; border: none;
+      border-radius: 25px; cursor: pointer;
+    }
+    button:hover { background: #ff4081; }
+    #hidden {
+      display: none; margin-top: 20px;
+      animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+  </style>
+</head>
+<body>
+  <h1>💌Special Message</h1>
+  <div class="message">
+    <p>"Happy happy Birthday love love, my First Everything. I wish you all the best in life, and I hope you will find the future you always dream of. Always be your number one fan, always here for you anytime. Handa akong manatili hanggang sayong pagkalma, you're the only person I want to spend life with, the only person I wished to love me again. I love you so much, from day 1 until now. Day 365 of wishing of you to be mine forever.
+    You are the most beautiful part of my life
+    Happiest birthday,Love love.❤️ 
+    punta ka igdi, igdi kana lang ulit mag celebrate, halaton taka:)</p>
+
+    <button onclick="showSurprise()"> Click mo</button>
+    <div id="hidden">
+      <img src="5.jpg" style="width:60%; border-radius:15px;">
+      <p>I will always love and choose you, Love.💍</p>
+    </div>
+  </div>
+  <button onclick="location.href='surprise.html'">Again</button>
+
+  <script>
+    function showSurprise() {
+      document.getElementById("hidden").style.display = "block";
+    }
+  </script>
+</body>
+</html>
